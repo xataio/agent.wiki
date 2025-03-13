@@ -1,40 +1,47 @@
-This guide shows you how to deploy the Xata Agent on an EC2 instance using Docker deploy:
+This guide walks you through deploying the Xata Agent on an EC2 instance using Docker.
 
-- Create an EC2 instance using the AWS console.
-- Choose a name, for example `xata-agent`.
-- Select Ubuntu for the Operating System.
-- Recommended instance type is `t2.medium`.
-- Recommended storage is 25GB.
+## 1. Create an EC2 Instance
+
+- Open the AWS console and create a new EC2 instance.
+- Name it something like `xata-agent`.
+- Select Ubuntu as the operating system.
+- Use `t2.medium` as the instance type (recommended).
+- Set storage to 25GB (recommended).
+- Select or create a key pair for SSH access.
+- Configure VPC and Security Group settings so the instance can access the RDS instances you want to monitor. This depends on your network setup.
+- Click **Launch instance**.
 
 <img width="1330" alt="Screenshot 2025-03-13 at 00 16 52" src="https://github.com/user-attachments/assets/7b1f2657-71e1-48d3-b381-bfe629a0e44c" />
 
-- Select or create a key pair
-- Configure VPC and/or Security Group in so that the EC2 instance has access to the relevant RDS instances that you want to monitor. This depends on your networking setup.
-- Click **Launch instance**.
-- Connect to the newly created instance via SSH.
-- Install Docker:
+## 2. Connect to the Instance
+
+Once the instance is running, connect via SSH:
+
+```sh
+ssh -i your-key.pem ubuntu@your-ec2-ip
+```
+
+## 3. Install Docker
+
+Run the following command to install Docker:
 
 ```sh
 sudo snap install docker
 ```
 
-- Clone the agent repository:
+## 4. Clone the Xata Agent Repository
 
 ```sh
 git clone git@github.com:xataio/agent.git
-```
-
-- Go to the agent repository:
-
-```sh
 cd agent
 ```
+## 5. Configure Environment Variables
 
-- Edit the `.env.production` file. Set the public URL to the DNS name or IP address of the EC2 instance (port 8080). Also, add at least the OpenAI API key.
+Edit the `.env.production` file and set the public URL to the EC2 instance’s DNS name or IP (port 8080). Also, add at least the OpenAI API key:
 
 ```
 # Public URL of the app
-PUBLIC_URL=http://ec2-.....eu-central-1.compute.amazonaws.com:8080
+PUBLIC_URL=http://<your-ec2-ip>:8080
 
 # LLM API credentials
 OPENAI_API_KEY=sk-proj-....
@@ -42,16 +49,24 @@ DEEPSEEK_API_KEY=
 ANTHROPIC_API_KEY=
 ```
 
-* Start tmux
+## 6. Start the Agent
 
-```sh
-tmux
-```
+Run the following steps:
 
-* Start the agent with docker compose:
+- Start a `tmux` session to keep the process running in the background:
+  
+  ```sh
+  tmux
+  ```
 
-```
-sudo docker compose up
-```
+- Start the agent using Docker Compose:
+  
+  ```sh
+  sudo docker compose up
+  ```
 
-* Open the public URL in a browser to continue the setup.
+## 7. Continue via the web UI
+
+- Open the **public URL** (`http://<your-ec2-ip>:8080`) your browser to continue setup.
+- Give a name to your project.
+- Follow the **Onboarding** guide in the UI
