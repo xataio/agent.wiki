@@ -1,5 +1,4 @@
----
-## Creating an IAM Policy and User for the Xata Agent
+This guide walks you through creating an IAM policy and user to be used by the Xata Agent.
 
 ### Step 1: Create an IAM Policy
 1. Open the **IAM Console**, navigate to the **Policies** page, and click **Create policy**.
