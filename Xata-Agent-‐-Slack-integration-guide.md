@@ -1,4 +1,4 @@
-This guide describes how to create a Slack app integration for the Xata agent. It is based on this [guide](https://api.slack.com/messaging/webhooks) from the Slack docs. You will be able to choose a channel in which the Agent posts notifications.
+This guide describes how to create a Slack app integration for the Xata agent. It is based on this [guide](https://api.slack.com/messaging/webhooks) from the Slack docs. You will be able to choose a channel where the agent posts notifications.
 
 * Go to the [Slack apps](https://api.slack.com/apps) page and click **Create New App**.
 
@@ -6,18 +6,18 @@ This guide describes how to create a Slack app integration for the Xata agent. I
 
 * Choose **From scratch**
 
-* For the app name, choose `xata`. Choose the workspace in which you'd like to install the integration. Click **Create App**.
+* For the app name, enter `xata`. Select the workspace where you want to install the integration, then click **Create App**.
 
 <img width="547" alt="Screenshot 2025-03-13 at 00 00 44" src="https://github.com/user-attachments/assets/fc7f5559-39a7-45f6-83c3-c739ef65979d" />
 
 
-* Go to the **Incoming Webhooks** page (under **Features**). Enable incoming webhooks.
+* Go to the **Incoming Webhooks** page (under **Features**) and enable incoming webhooks.
 
 * Click **Add New Webhook to Workspace**:
 
 <img width="721" alt="Screenshot 2025-03-13 at 00 02 22" src="https://github.com/user-attachments/assets/e0c88497-9137-4d68-b7c4-a467c310b87b" />
 
-* Choose the channel where you'd like to send notifications to:
+* Select the channel where you'd like to send notifications:
 
 <img width="600" alt="Screenshot 2025-03-13 at 00 03 58" src="https://github.com/user-attachments/assets/14ca107f-a7ed-4d40-bf4b-d73c557c2f18" />
 
