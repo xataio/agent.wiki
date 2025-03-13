@@ -7,5 +7,5 @@ Xata Agent Guides:
 
 Quick Demo:
 
-https://github.com/user-attachments/assets/fc6f5195-ed0f-4fe8-bdc9-233638a720a4
+https://github.com/user-attachments/assets/cdd2da8f-2d9d-4794-ada5-da161a8861fd
 
