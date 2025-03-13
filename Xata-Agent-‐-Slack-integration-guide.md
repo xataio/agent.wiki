@@ -2,7 +2,7 @@ This guide walks you through setting up a Slack app integration for the Xata Age
 
 ### Step 1: Create a New Slack App
 
-1. Open the [[Slack Apps](https://api.slack.com/apps)](https://api.slack.com/apps) page and click **Create New App**.
+1. Open the [Slack Apps](https://api.slack.com/apps) page and click **Create New App**.
 
 <img width="1013" alt="Screenshot 2025-03-12 at 23 56 43" src="https://github.com/user-attachments/assets/69e40402-6238-460e-966e-d8544852b4f0" />
 
@@ -36,4 +36,7 @@ This guide walks you through setting up a Slack app integration for the Xata Age
 
 1. Go to the **Basic Information** page.
 2. Scroll down to **Display Information**.
-3. Upload a logo to personalize the integration.
+3. Upload this [logo](https://github.com/user-attachments/assets/546d5265-a46d-4ad6-8046-a9dd6a353be7) to give the agent a face:
+
+![xata-agent](https://github.com/user-attachments/assets/546d5265-a46d-4ad6-8046-a9dd6a353be7)
+
