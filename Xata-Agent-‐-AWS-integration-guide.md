@@ -16,7 +16,8 @@ This guide walks you through creating an IAM policy and user to be used by the X
                 "rds:ListTagsForResource",
                 "rds:DescribeDBClusterSnapshots",
                 "rds:DescribeDBInstanceAutomatedBackups",
-                "rds:DescribeDBSnapshots"
+                "rds:DescribeDBSnapshots",
+                "rds:DescribeDBLogFiles"
             ],
             "Resource": "*"
         },
