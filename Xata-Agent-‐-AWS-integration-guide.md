@@ -6,41 +6,42 @@ This guide walks you through creating an IAM policy and user to be used by the X
 
 ```json
 {
-    "Version": "2012-10-17",
-    "Statement": [
-        {
-            "Effect": "Allow",
-            "Action": [
-                "rds:DescribeDBInstances",
-                "rds:DescribeDBClusters",
-                "rds:ListTagsForResource",
-                "rds:DescribeDBClusterSnapshots",
-                "rds:DescribeDBInstanceAutomatedBackups",
-                "rds:DescribeDBSnapshots",
-                "rds:DescribeDBLogFiles"
-            ],
-            "Resource": "*"
-        },
-        {
-            "Effect": "Allow",
-            "Action": [
-                "cloudwatch:GetMetricStatistics",
-                "cloudwatch:ListMetrics",
-                "cloudwatch:GetMetricData"
-            ],
-            "Resource": "*"
-        },
-        {
-            "Effect": "Allow",
-            "Action": [
-                "logs:DescribeLogGroups",
-                "logs:DescribeLogStreams",
-                "logs:GetLogEvents",
-                "logs:FilterLogEvents"
-            ],
-            "Resource": "*"
-        }
-    ]
+	"Version": "2012-10-17",
+	"Statement": [
+		{
+			"Effect": "Allow",
+			"Action": [
+				"rds:DescribeDBInstances",
+				"rds:DescribeDBClusters",
+				"rds:ListTagsForResource",
+				"rds:DescribeDBClusterSnapshots",
+				"rds:DescribeDBInstanceAutomatedBackups",
+				"rds:DescribeDBSnapshots",
+				"rds:DescribeDBLogFiles",
+				"rds:DownloadDBLogFilePortion"
+			],
+			"Resource": "*"
+		},
+		{
+			"Effect": "Allow",
+			"Action": [
+				"cloudwatch:GetMetricStatistics",
+				"cloudwatch:ListMetrics",
+				"cloudwatch:GetMetricData"
+			],
+			"Resource": "*"
+		},
+		{
+			"Effect": "Allow",
+			"Action": [
+				"logs:DescribeLogGroups",
+				"logs:DescribeLogStreams",
+				"logs:GetLogEvents",
+				"logs:FilterLogEvents"
+			],
+			"Resource": "*"
+		}
+	]
 }
 ```
 
