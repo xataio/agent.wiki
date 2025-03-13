@@ -5,5 +5,7 @@ Xata Agent Guides:
 - [Slack Integration](https://github.com/xataio/agent/wiki/Xata-Agent-%E2%80%90-Slack-integration-guide)
 
 
-https://github.com/user-attachments/assets/5bb426cc-35e7-4a68-8832-d67f7a14e2f7
+Quick Demo:
+
+https://github.com/user-attachments/assets/fc6f5195-ed0f-4fe8-bdc9-233638a720a4
 
