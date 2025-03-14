@@ -36,7 +36,4 @@ This guide walks you through setting up a Slack app integration for the Xata Age
 
 1. Go to the **Basic Information** page.
 2. Scroll down to **Display Information**.
-3. Upload this [logo](https://github.com/xataio/agent/blob/main/brand-kit/logo/xata-agent.png) to give the agent a face:
-
-![xata-agent](https://github.com/xataio/agent/blob/main/brand-kit/logo/xata-agent.png)
-
+3. Upload this [logo](https://github.com/xataio/agent/blob/main/brand-kit/logo/xata-agent.png) to give the agent a face.
