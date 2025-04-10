@@ -32,7 +32,7 @@ sudo snap install docker
 ## 4. Clone the Xata Agent Repository
 
 ```sh
-git clone https://github.com/xataio/agent.gi
+git clone https://github.com/xataio/agent.git
 cd agent
 ```
 ## 5. Configure Environment Variables
