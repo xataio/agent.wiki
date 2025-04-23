@@ -4,7 +4,7 @@ Xata Agent Guides:
 - [AWS Integration](https://github.com/xataio/agent/wiki/Xata-Agent-%E2%80%90-AWS-integration-guide)
 - [GCP Integration](https://github.com/xataio/agent/wiki/Xata-Agent-%E2%80%90-GCP-CloudSQL-integration-guide)
 - [Slack Integration](https://github.com/xataio/agent/wiki/Xata-Agent-%E2%80%90-Slack-integration-guide)
-- [Use with LiteLLM] (https://github.com/xataio/agent/wiki/Xata-Agent-%E2%80%90-Use-with-LiteLLM)
+- [Use with LiteLLM](https://github.com/xataio/agent/wiki/Xata-Agent-%E2%80%90-Use-with-LiteLLM)
 
 
 Quick Demo:
