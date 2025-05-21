@@ -5,6 +5,7 @@ Xata Agent Guides:
 - [GCP Integration](https://github.com/xataio/agent/wiki/Xata-Agent-%E2%80%90-GCP-CloudSQL-integration-guide)
 - [Slack Integration](https://github.com/xataio/agent/wiki/Xata-Agent-%E2%80%90-Slack-integration-guide)
 - [Use with LiteLLM](https://github.com/xataio/agent/wiki/Xata-Agent-%E2%80%90-Use-with-LiteLLM)
+- [Create custom tools via a local MCP server](https://github.com/xataio/agent/wiki/Create-custom-tools-via-a-local-MCP-server)
 
 
 Quick Demo:
